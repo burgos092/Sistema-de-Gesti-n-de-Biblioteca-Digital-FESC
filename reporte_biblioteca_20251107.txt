@@ -1,0 +1,63 @@
+============================================================
+REPORTE DE BIBLIOTECA DIGITAL FESC
+Fecha de generación: 07/11/2025 21:48:06
+============================================================
+
+=== ESTADÍSTICAS GENERALES ===
+Total de libros: 10
+Libros prestados: 6
+Libros disponibles: 4
+Usuarios activos: 5
+Total préstamos realizados: 7
+Préstamos activos: 6
+Multas pendientes: $0
+Categoría más popular: Ficción (3 préstamos)
+Usuario más activo: Juan Pérez (3 préstamos)
+
+=== PRÉSTAMOS ACTIVOS ===
+
+Préstamo #2:
+  Libro: 1984
+  Usuario: Juan Pérez
+  Estado: Activo
+  Fecha préstamo: 07/11/2025
+  Fecha límite: 21/11/2025
+
+Préstamo #3:
+  Libro: Don Quijote de la Mancha
+  Usuario: Juan Pérez
+  Estado: Activo
+  Fecha préstamo: 07/11/2025
+  Fecha límite: 21/11/2025
+
+Préstamo #4:
+  Libro: Introducción a la Programación
+  Usuario: María González
+  Estado: Activo
+  Fecha préstamo: 07/11/2025
+  Fecha límite: 21/11/2025
+
+Préstamo #5:
+  Libro: Clean Code
+  Usuario: María González
+  Estado: Activo
+  Fecha préstamo: 07/11/2025
+  Fecha límite: 21/11/2025
+
+Préstamo #6:
+  Libro: Python Crash Course
+  Usuario: Carlos Rodríguez
+  Estado: Activo
+  Fecha préstamo: 07/11/2025
+  Fecha límite: 21/11/2025
+
+Préstamo #7:
+  Libro: Breve historia del tiempo
+  Usuario: Ana Martínez
+  Estado: Activo
+  Fecha préstamo: 07/11/2025
+  Fecha límite: 21/11/2025
+
+============================================================
+Fin del reporte
+============================================================

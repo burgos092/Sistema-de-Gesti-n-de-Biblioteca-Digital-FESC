@@ -1,0 +1,96 @@
+{
+  "libros": [
+    {
+      "isbn": "978-8-42042-634-1",
+      "titulo": "El amor en los tiempos del cólera",
+      "autor": "Gabriel García Márquez",
+      "año_publicacion": 1985,
+      "categoria": "Ficción"
+    },
+    {
+      "isbn": "978-0-14118-776-1",
+      "titulo": "Fahrenheit 451",
+      "autor": "Ray Bradbury",
+      "año_publicacion": 1953,
+      "categoria": "Ficción"
+    },
+    {
+      "isbn": "978-8-43760-494-7",
+      "titulo": "Don Quijote de la Mancha",
+      "autor": "Miguel de Cervantes",
+      "año_publicacion": 1900,
+      "categoria": "Ficción"
+    },
+    {
+      "isbn": "978-0-13235-088-4",
+      "titulo": "Clean Code",
+      "autor": "Robert C. Martin",
+      "año_publicacion": 2008,
+      "categoria": "Técnico"
+    },
+    {
+      "isbn": "978-0-59652-068-7",
+      "titulo": "Learning Python",
+      "autor": "Mark Lutz",
+      "año_publicacion": 2013,
+      "categoria": "Técnico"
+    },
+    {
+      "isbn": "978-1-49192-706-9",
+      "titulo": "Python Crash Course",
+      "autor": "Eric Matthes",
+      "año_publicacion": 2019,
+      "categoria": "Técnico"
+    },
+    {
+      "isbn": "978-0-38549-081-8",
+      "titulo": "Breve historia del tiempo",
+      "autor": "Stephen Hawking",
+      "año_publicacion": 1988,
+      "categoria": "Ciencia"
+    },
+    {
+      "isbn": "978-6-07311-419-8",
+      "titulo": "Sapiens: De animales a dioses",
+      "autor": "Yuval Noah Harari",
+      "año_publicacion": 2014,
+      "categoria": "Historia"
+    },
+    {
+      "isbn": "978-8-43656-296-1",
+      "titulo": "21 lecciones para el siglo XXI",
+      "autor": "Yuval Noah Harari",
+      "año_publicacion": 2018,
+      "categoria": "Historia"
+    },
+    {
+      "isbn": "978-0-74324-146-3",
+      "titulo": "La última cena",
+      "autor": "Dan Brown",
+      "año_publicacion": 2017,
+      "categoria": "Arte"
+    }
+  ],
+  "usuarios": [
+    {
+      "nombre": "Andrea Sánchez",
+      "email": "andrea.sanchez@fesc.edu.co"
+    },
+    {
+      "nombre": "Pedro Torres",
+      "email": "pedro.torres@fesc.edu.co"
+    },
+    {
+      "nombre": "Laura Ramírez",
+      "email": "laura.ramirez@fesc.edu.co"
+    },
+    {
+      "nombre": "Diego Castro",
+      "email": "diego.castro@fesc.edu.co"
+    },
+    {
+      "nombre": "Sofía Morales",
+      "email": "sofia.morales@fesc.edu.co"
+    }
+  ]
+}
